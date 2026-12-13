@@ -1,0 +1,6 @@
+{
+  "name": "FixLog",
+  "description": "Field observation tracker with before and after photos, location, and corrective action descriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

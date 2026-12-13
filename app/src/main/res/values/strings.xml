@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">FixLog</string>
+    <string name="app_subtitle">Before &amp; After Field Log</string>
+
+    <!-- Navigation & Actions -->
+    <string name="action_new_observation">New Observation</string>
+    <string name="action_save_observation">Save Observation</string>
+    <string name="action_update_observation">Update Observation</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_take_photo">Camera</string>
+    <string name="action_pick_gallery">Gallery</string>
+    <string name="action_replace_photo">Replace</string>
+    <string name="action_remove_photo">Remove</string>
+    <string name="action_share_card">Share Photo Card</string>
+    <string name="action_export_all">Export All</string>
+    <string name="section_export">Export Observation</string>
+    <string name="export_sheet_title">Export Observations</string>
+    <string name="export_pdf">PDF (.pdf)</string>
+    <string name="export_excel">Excel (.xlsx)</string>
+    <string name="export_word">Word (.docx)</string>
+    <string name="export_ppt">PowerPoint (.pptx)</string>
+    <string name="error_export_failed">Could not generate export file.</string>
+    <string name="action_add_after_photo">Attach After Photo</string>
+    <string name="action_mark_resolved">Mark Resolved</string>
+    <string name="action_reopen_issue">Reopen Issue</string>
+
+    <!-- Filters & Stats -->
+    <string name="filter_all">All</string>
+    <string name="filter_open">Open</string>
+    <string name="filter_resolved">Resolved</string>
+    <string name="search_placeholder">Search observation, location, or code…</string>
+    <string name="stat_total">Total Logs</string>
+    <string name="stat_open">Pending Fix</string>
+    <string name="stat_resolved">Resolved</string>
+
+    <!-- Statuses -->
+    <string name="status_open">Open Issue</string>
+    <string name="status_resolved">Resolved</string>
+
+    <!-- Sections & Labels -->
+    <string name="section_photos">Before &amp; After Photos</string>
+    <string name="label_before_photo">BEFORE (Issue Identified)</string>
+    <string name="label_after_photo">AFTER (Correction Applied)</string>
+    <string name="badge_before">BEFORE</string>
+    <string name="badge_after">AFTER</string>
+    <string name="hint_before_photo">Attach client photo or snap issue</string>
+    <string name="hint_after_photo">Attach photo once fixed (optional now)</string>
+
+    <string name="section_observation">Observation</string>
+    <string name="hint_observation_title">e.g. Water leak under North Wing sink</string>
+    <string name="label_category">Category</string>
+    <string name="label_priority">Priority</string>
+
+    <string name="section_location">Location</string>
+    <string name="hint_location">Building, floor, room, or site area (optional)</string>
+    <string name="empty_location_note">No location specified.</string>
+
+    <!-- Comparison Modes -->
+    <string name="mode_side_by_side">Side by Side</string>
+    <string name="mode_slider">Compare Slider</string>
+    <string name="slider_instruction">Drag handle left or right to compare Before &amp; After</string>
+
+    <!-- Empty & Feedback States -->
+    <string name="empty_title">No observations logged yet</string>
+    <string name="empty_subtitle">Capture a Before photo from a client issue, add your Observation and Location, then attach an After photo once corrected.</string>
+    <string name="empty_filtered_title">No matching observations</string>
+    <string name="empty_filtered_subtitle">Try clearing your search or switching status filters.</string>
+    <string name="delete_confirm_title">Delete observation?</string>
+    <string name="delete_confirm_message">This permanently removes the observation record and its attached Before and After photos from this device.</string>
+    <string name="error_camera_permission">Camera permission is needed to take a photo. You can still pick from Gallery.</string>
+    <string name="error_empty_observation">Add at least a photo or an observation summary before saving.</string>
+    <string name="msg_saved">Observation saved</string>
+    <string name="msg_updated">Observation updated</string>
+    <string name="msg_deleted">Observation deleted</string>
+</resources>
